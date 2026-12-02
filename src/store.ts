@@ -7,6 +7,7 @@ import { inspect, tile } from './inspect.js';
 import type { Report } from './inspect.js';
 import { opticalDiagnostics } from './diagnostics.js';
 import { regionEvidence } from './evidence.js';
+import { sharedStripReport, sharedWindowReport, requireFilterName } from './shared.js';
 import { readSetup } from './setup.js';
 import { readStrip, setupReference } from './strip.js';
 
@@ -231,6 +232,18 @@ export class InspectionStore {
   evidence(input: unknown, filter: unknown, region: unknown) {
     const { row, result } = this.recheck(input);
     return { ...identity(row), ...regionEvidence(result, filter, region) };
+  }
+
+  sharedStrip(input: unknown, filterValue: unknown) {
+    const { row, setup, strip } = this.recheck(input);
+    const filter = requireFilterName(filterValue);
+    return { ...identity(row), ...sharedStripReport(setup, strip, filter) };
+  }
+
+  sharedWindow(input: unknown, filterValue: unknown, bounds: unknown) {
+    const { row, setup, strip } = this.recheck(input);
+    const filter = requireFilterName(filterValue);
+    return { ...identity(row), ...sharedWindowReport(setup, strip, filter, bounds) };
   }
 
   review(input: unknown, candidate: unknown, limits: unknown) {

@@ -57,6 +57,16 @@ const commands: Record<string, Command> = {
     description: '查阅区域内各相机的直接测量及参与情况',
     run: (store, [id, filter, region]) => store.evidence(id, filter, region),
   },
+  shared: {
+    arguments: ['strip-id', 'filter'],
+    description: '共源方差可选模式：长条带逐格核算同源读数的抵消与放大',
+    run: (store, [id, filter]) => store.sharedStrip(id, filter),
+  },
+  'shared-cell': {
+    arguments: ['strip-id', 'filter', 'window.json'],
+    description: '重放窗口内各格的共享原始来源、系数路径与方差分解',
+    run: (store, [id, filter, file]) => store.sharedWindow(id, filter, read(file)),
+  },
   diagnostics: {
     arguments: ['strip-id', 'diagnostics.json'],
     description: '定位直射与斜射出现偏差的行列和区间',

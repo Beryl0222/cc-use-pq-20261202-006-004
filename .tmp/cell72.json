@@ -1,0 +1,469 @@
+{
+  "id": "Strip",
+  "setup": "Film",
+  "setupHash": "ecef0d2022324d32f78ca2d4863552922f0aa783a7c241848f270098e7d72916",
+  "inputHash": "e9cc3eae3b8b4398624e8c2605f36a7a2226622bfac3007f838084010c0b8f6e",
+  "reportHash": "752cab79547eedd984ba9e65dc2b0993bfdca7865eebcc99cc85661b451c7839",
+  "pipeline": "optical-strip-v1",
+  "mode": "shared-source-v1",
+  "contract": "raw-source-linear-enumeration-v1",
+  "filter": {
+    "name": "Bright",
+    "direction": "bright"
+  },
+  "window": {
+    "left": 7,
+    "top": 2,
+    "width": 1,
+    "height": 1
+  },
+  "rows": [
+    [
+      {
+        "x": 7,
+        "y": 2,
+        "filter": "Bright",
+        "status": "ready",
+        "value": 0.19999999999999996,
+        "score": 14.250163515998016,
+        "legacyScore": 14.286473578509511,
+        "reason": 0,
+        "supportMass": 1,
+        "readNoiseVariance": 0.00019597916666666673,
+        "roughnessVariance": 0,
+        "floorVariance": 0.000001,
+        "totalVariance": 0.00019697916666666673,
+        "covarianceAdjustment": 0,
+        "uniqueSources": 14,
+        "leafTerms": 14,
+        "cancellationSources": 0,
+        "amplificationSources": 0,
+        "sources": [
+          {
+            "camera": "Direct",
+            "tick": 120,
+            "row": 2,
+            "column": 7,
+            "id": "Direct#120#r2c7",
+            "variance": 0.00035025,
+            "coefficient": 0.5,
+            "contribution": 0.0000875625,
+            "independentContribution": 0.0000875625,
+            "paths": [
+              {
+                "chain": "response tap center (7,2) h=1 v=1 alpha=1 -> consensus equal-average direct+oblique -> fusion direct:Direct weight=2855.1034975017847/2855.1034975017847 -> projection r=2 tick=120 c=7 overlap=1/1",
+                "coefficient": 0.5
+              }
+            ],
+            "cancelling": false,
+            "amplifying": false
+          },
+          {
+            "camera": "Oblique",
+            "tick": 120,
+            "row": 2,
+            "column": 7,
+            "id": "Oblique#120#r2c7",
+            "variance": 0.00035025,
+            "coefficient": 0.5,
+            "contribution": 0.0000875625,
+            "independentContribution": 0.0000875625,
+            "paths": [
+              {
+                "chain": "response tap center (7,2) h=1 v=1 alpha=1 -> consensus equal-average direct+oblique -> fusion oblique:Oblique weight=2855.1034975017847/2855.1034975017847 -> projection r=2 tick=120 c=7 overlap=1/1",
+                "coefficient": 0.5
+              }
+            ],
+            "cancelling": false,
+            "amplifying": false
+          },
+          {
+            "camera": "Direct",
+            "tick": 120,
+            "row": 2,
+            "column": 10,
+            "id": "Direct#120#r2c10",
+            "variance": 0.00025025,
+            "coefficient": -0.08333333333333333,
+            "contribution": 0.000001737847222222222,
+            "independentContribution": 0.000001737847222222222,
+            "paths": [
+              {
+                "chain": "background subtract q=(7,2) peer=(10,2) b=0.16666666666666666 -> consensus equal-average direct+oblique -> fusion direct:Direct weight=3996.0039960039962/3996.0039960039962 -> projection r=2 tick=120 c=10 overlap=1/1",
+                "coefficient": -0.08333333333333333
+              }
+            ],
+            "cancelling": false,
+            "amplifying": false
+          },
+          {
+            "camera": "Direct",
+            "tick": 120,
+            "row": 2,
+            "column": 4,
+            "id": "Direct#120#r2c4",
+            "variance": 0.00025025,
+            "coefficient": -0.08333333333333333,
+            "contribution": 0.000001737847222222222,
+            "independentContribution": 0.000001737847222222222,
+            "paths": [
+              {
+                "chain": "background subtract q=(7,2) peer=(4,2) b=0.16666666666666666 -> consensus equal-average direct+oblique -> fusion direct:Direct weight=3996.0039960039962/3996.0039960039962 -> projection r=2 tick=120 c=4 overlap=1/1",
+                "coefficient": -0.08333333333333333
+              }
+            ],
+            "cancelling": false,
+            "amplifying": false
+          },
+          {
+            "camera": "Direct",
+            "tick": 120,
+            "row": 2,
+            "column": 5,
+            "id": "Direct#120#r2c5",
+            "variance": 0.00025025,
+            "coefficient": -0.08333333333333333,
+            "contribution": 0.000001737847222222222,
+            "independentContribution": 0.000001737847222222222,
+            "paths": [
+              {
+                "chain": "background subtract q=(7,2) peer=(5,2) b=0.16666666666666666 -> consensus equal-average direct+oblique -> fusion direct:Direct weight=3996.0039960039962/3996.0039960039962 -> projection r=2 tick=120 c=5 overlap=1/1",
+                "coefficient": -0.08333333333333333
+              }
+            ],
+            "cancelling": false,
+            "amplifying": false
+          },
+          {
+            "camera": "Direct",
+            "tick": 120,
+            "row": 2,
+            "column": 6,
+            "id": "Direct#120#r2c6",
+            "variance": 0.00025025,
+            "coefficient": -0.08333333333333333,
+            "contribution": 0.000001737847222222222,
+            "independentContribution": 0.000001737847222222222,
+            "paths": [
+              {
+                "chain": "background subtract q=(7,2) peer=(6,2) b=0.16666666666666666 -> consensus equal-average direct+oblique -> fusion direct:Direct weight=3996.0039960039962/3996.0039960039962 -> projection r=2 tick=120 c=6 overlap=1/1",
+                "coefficient": -0.08333333333333333
+              }
+            ],
+            "cancelling": false,
+            "amplifying": false
+          },
+          {
+            "camera": "Direct",
+            "tick": 120,
+            "row": 2,
+            "column": 8,
+            "id": "Direct#120#r2c8",
+            "variance": 0.00025025,
+            "coefficient": -0.08333333333333333,
+            "contribution": 0.000001737847222222222,
+            "independentContribution": 0.000001737847222222222,
+            "paths": [
+              {
+                "chain": "background subtract q=(7,2) peer=(8,2) b=0.16666666666666666 -> consensus equal-average direct+oblique -> fusion direct:Direct weight=3996.0039960039962/3996.0039960039962 -> projection r=2 tick=120 c=8 overlap=1/1",
+                "coefficient": -0.08333333333333333
+              }
+            ],
+            "cancelling": false,
+            "amplifying": false
+          },
+          {
+            "camera": "Direct",
+            "tick": 120,
+            "row": 2,
+            "column": 9,
+            "id": "Direct#120#r2c9",
+            "variance": 0.00025025,
+            "coefficient": -0.08333333333333333,
+            "contribution": 0.000001737847222222222,
+            "independentContribution": 0.000001737847222222222,
+            "paths": [
+              {
+                "chain": "background subtract q=(7,2) peer=(9,2) b=0.16666666666666666 -> consensus equal-average direct+oblique -> fusion direct:Direct weight=3996.0039960039962/3996.0039960039962 -> projection r=2 tick=120 c=9 overlap=1/1",
+                "coefficient": -0.08333333333333333
+              }
+            ],
+            "cancelling": false,
+            "amplifying": false
+          },
+          {
+            "camera": "Oblique",
+            "tick": 120,
+            "row": 2,
+            "column": 10,
+            "id": "Oblique#120#r2c10",
+            "variance": 0.00025025,
+            "coefficient": -0.08333333333333333,
+            "contribution": 0.000001737847222222222,
+            "independentContribution": 0.000001737847222222222,
+            "paths": [
+              {
+                "chain": "background subtract q=(7,2) peer=(10,2) b=0.16666666666666666 -> consensus equal-average direct+oblique -> fusion oblique:Oblique weight=3996.0039960039962/3996.0039960039962 -> projection r=2 tick=120 c=10 overlap=1/1",
+                "coefficient": -0.08333333333333333
+              }
+            ],
+            "cancelling": false,
+            "amplifying": false
+          },
+          {
+            "camera": "Oblique",
+            "tick": 120,
+            "row": 2,
+            "column": 4,
+            "id": "Oblique#120#r2c4",
+            "variance": 0.00025025,
+            "coefficient": -0.08333333333333333,
+            "contribution": 0.000001737847222222222,
+            "independentContribution": 0.000001737847222222222,
+            "paths": [
+              {
+                "chain": "background subtract q=(7,2) peer=(4,2) b=0.16666666666666666 -> consensus equal-average direct+oblique -> fusion oblique:Oblique weight=3996.0039960039962/3996.0039960039962 -> projection r=2 tick=120 c=4 overlap=1/1",
+                "coefficient": -0.08333333333333333
+              }
+            ],
+            "cancelling": false,
+            "amplifying": false
+          },
+          {
+            "camera": "Oblique",
+            "tick": 120,
+            "row": 2,
+            "column": 5,
+            "id": "Oblique#120#r2c5",
+            "variance": 0.00025025,
+            "coefficient": -0.08333333333333333,
+            "contribution": 0.000001737847222222222,
+            "independentContribution": 0.000001737847222222222,
+            "paths": [
+              {
+                "chain": "background subtract q=(7,2) peer=(5,2) b=0.16666666666666666 -> consensus equal-average direct+oblique -> fusion oblique:Oblique weight=3996.0039960039962/3996.0039960039962 -> projection r=2 tick=120 c=5 overlap=1/1",
+                "coefficient": -0.08333333333333333
+              }
+            ],
+            "cancelling": false,
+            "amplifying": false
+          },
+          {
+            "camera": "Oblique",
+            "tick": 120,
+            "row": 2,
+            "column": 6,
+            "id": "Oblique#120#r2c6",
+            "variance": 0.00025025,
+            "coefficient": -0.08333333333333333,
+            "contribution": 0.000001737847222222222,
+            "independentContribution": 0.000001737847222222222,
+            "paths": [
+              {
+                "chain": "background subtract q=(7,2) peer=(6,2) b=0.16666666666666666 -> consensus equal-average direct+oblique -> fusion oblique:Oblique weight=3996.0039960039962/3996.0039960039962 -> projection r=2 tick=120 c=6 overlap=1/1",
+                "coefficient": -0.08333333333333333
+              }
+            ],
+            "cancelling": false,
+            "amplifying": false
+          },
+          {
+            "camera": "Oblique",
+            "tick": 120,
+            "row": 2,
+            "column": 8,
+            "id": "Oblique#120#r2c8",
+            "variance": 0.00025025,
+            "coefficient": -0.08333333333333333,
+            "contribution": 0.000001737847222222222,
+            "independentContribution": 0.000001737847222222222,
+            "paths": [
+              {
+                "chain": "background subtract q=(7,2) peer=(8,2) b=0.16666666666666666 -> consensus equal-average direct+oblique -> fusion oblique:Oblique weight=3996.0039960039962/3996.0039960039962 -> projection r=2 tick=120 c=8 overlap=1/1",
+                "coefficient": -0.08333333333333333
+              }
+            ],
+            "cancelling": false,
+            "amplifying": false
+          },
+          {
+            "camera": "Oblique",
+            "tick": 120,
+            "row": 2,
+            "column": 9,
+            "id": "Oblique#120#r2c9",
+            "variance": 0.00025025,
+            "coefficient": -0.08333333333333333,
+            "contribution": 0.000001737847222222222,
+            "independentContribution": 0.000001737847222222222,
+            "paths": [
+              {
+                "chain": "background subtract q=(7,2) peer=(9,2) b=0.16666666666666666 -> consensus equal-average direct+oblique -> fusion oblique:Oblique weight=3996.0039960039962/3996.0039960039962 -> projection r=2 tick=120 c=9 overlap=1/1",
+                "coefficient": -0.08333333333333333
+              }
+            ],
+            "cancelling": false,
+            "amplifying": false
+          }
+        ],
+        "roughness": [
+          {
+            "q": 39,
+            "x": 7,
+            "y": 2,
+            "alpha": 1,
+            "roughness": 0,
+            "floorAdd": 0.000001,
+            "contribution": 0.000001,
+            "keptPeers": [
+              36,
+              37,
+              38,
+              40,
+              41,
+              42
+            ],
+            "trimmedPeers": [
+              34,
+              35,
+              43,
+              44
+            ]
+          }
+        ],
+        "frozen": {
+          "mass": 1,
+          "kernelSupport": [
+            {
+              "q": 39,
+              "x": 7,
+              "y": 2,
+              "horizontalTap": 1,
+              "verticalTap": 1,
+              "coverage": 1,
+              "weight": 1,
+              "alpha": 1
+            }
+          ],
+          "fusionWeights": [
+            {
+              "cell": 39,
+              "camera": "Direct",
+              "view": "direct",
+              "rawWeight": 2855.1034975017847,
+              "weight": 2855.1034975017847,
+              "capped": false
+            },
+            {
+              "cell": 36,
+              "camera": "Direct",
+              "view": "direct",
+              "rawWeight": 3996.0039960039962,
+              "weight": 3996.0039960039962,
+              "capped": false
+            },
+            {
+              "cell": 37,
+              "camera": "Direct",
+              "view": "direct",
+              "rawWeight": 3996.0039960039962,
+              "weight": 3996.0039960039962,
+              "capped": false
+            },
+            {
+              "cell": 38,
+              "camera": "Direct",
+              "view": "direct",
+              "rawWeight": 3996.0039960039962,
+              "weight": 3996.0039960039962,
+              "capped": false
+            },
+            {
+              "cell": 40,
+              "camera": "Direct",
+              "view": "direct",
+              "rawWeight": 3996.0039960039962,
+              "weight": 3996.0039960039962,
+              "capped": false
+            },
+            {
+              "cell": 41,
+              "camera": "Direct",
+              "view": "direct",
+              "rawWeight": 3996.0039960039962,
+              "weight": 3996.0039960039962,
+              "capped": false
+            },
+            {
+              "cell": 42,
+              "camera": "Direct",
+              "view": "direct",
+              "rawWeight": 3996.0039960039962,
+              "weight": 3996.0039960039962,
+              "capped": false
+            }
+          ],
+          "background": [
+            {
+              "q": 39,
+              "x": 7,
+              "y": 2,
+              "eligiblePeers": [
+                34,
+                35,
+                36,
+                37,
+                38,
+                40,
+                41,
+                42,
+                43,
+                44
+              ],
+              "keptPeers": [
+                36,
+                37,
+                38,
+                40,
+                41,
+                42
+              ],
+              "trimmedPeers": [
+                34,
+                35,
+                43,
+                44
+              ],
+              "peerWeights": [
+                {
+                  "index": 36,
+                  "weight": 0.16666666666666666
+                },
+                {
+                  "index": 37,
+                  "weight": 0.16666666666666666
+                },
+                {
+                  "index": 38,
+                  "weight": 0.16666666666666666
+                },
+                {
+                  "index": 40,
+                  "weight": 0.16666666666666666
+                },
+                {
+                  "index": 41,
+                  "weight": 0.16666666666666666
+                },
+                {
+                  "index": 42,
+                  "weight": 0.16666666666666666
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  ]
+}

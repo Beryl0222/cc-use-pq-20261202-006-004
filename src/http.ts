@@ -154,6 +154,19 @@ async function handle(store: InspectionStore, request: IncomingMessage, response
         queryArgs(query, ['filter', 'region']);
         output(response, 200, store.evidence(id, query.get('filter'), query.get('region')));
         return;
+      case 'shared':
+        requireMethod(request, response, 'GET');
+        queryArgs(query, ['filter']);
+        output(response, 200, store.sharedStrip(id, query.get('filter')));
+        return;
+      case 'shared-tile':
+        requireMethod(request, response, 'GET');
+        queryArgs(query, ['filter', 'left', 'top', 'width', 'height']);
+        output(response, 200, store.sharedWindow(id, query.get('filter'), {
+          left: queryNumber(query, 'left'), top: queryNumber(query, 'top'),
+          width: queryNumber(query, 'width'), height: queryNumber(query, 'height'),
+        }));
+        return;
       case 'diagnostics':
         requireMethod(request, response, 'POST');
         queryArgs(query, []);
