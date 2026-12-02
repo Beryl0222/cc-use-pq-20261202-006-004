@@ -1,0 +1,18 @@
+{
+  "name": "film-inspection-operators",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22.16 <23"},
+  "scripts": {
+    "build": "node node_modules/typescript/bin/tsc -p tsconfig.json",
+    "start": "node dist/src/server.js",
+    "inspect": "node dist/src/cli.js",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "acceptance": "npm run build && node dist/tests/acceptance.js"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.30",
+    "typescript": "5.8.3"
+  }
+}
